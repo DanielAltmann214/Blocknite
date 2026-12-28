@@ -1,0 +1,15 @@
+BLOCKNITE – Android-App-Projekt
+
+Dieses Projekt verpackt die mitgelieferte Blocknite-HTML-Datei in eine Android-WebView-App.
+App-Name: BLOCKNITE
+
+APK bauen (benötigt einen PC/Mac mit Android Studio und Internetzugang):
+1. Android Studio installieren.
+2. Dieses ZIP entpacken und den Ordner BlockniteAndroidProject in Android Studio öffnen.
+3. Warten, bis Gradle-Synchronisierung und SDK-Installation abgeschlossen sind.
+4. Menü Build > Build Bundle(s) / APK(s) > Build APK(s) auswählen.
+5. Die APK liegt danach unter app/build/outputs/apk/debug/app-debug.apk.
+6. APK aufs Android-Handy übertragen und öffnen. Falls Android fragt, Installation aus dieser Quelle erlauben.
+
+Hinweis: Dies ist der vollständige Android-Studio-Projektquellcode, keine bereits kompilierte APK.
+Zum Kompilieren ist das Android SDK erforderlich.
